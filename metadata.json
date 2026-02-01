@@ -1,0 +1,5 @@
+{
+  "name": "FitGenie",
+  "description": "Your AI-powered personal trainer and nutritionist. Generate custom workout plans, meal schedules, and get instant fitness advice using the power of Gemini.",
+  "requestFramePermissions": []
+}
